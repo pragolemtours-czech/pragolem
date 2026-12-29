@@ -52,6 +52,7 @@ export function Header() {
 			{ href: "/about", label: t("nav.about") },
 			{ href: "/reviews", label: t("nav.reviews") },
 			{ href: "/faq", label: t("nav.faq") },
+			{ href: "/blog", label: t("nav.blog") },
 			{ href: "/contact", label: t("nav.contact") },
 		],
 		[t],
