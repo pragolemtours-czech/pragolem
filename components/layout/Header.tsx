@@ -30,7 +30,7 @@ import { Separator } from "@/components/ui/separator";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { ThemeToggle } from "../ui/theme-toggle";
 
-type NavHref = "/tours" | "/about" | "/reviews" | "/faq" | "/contact";
+type NavHref = "/tours" | "/about" | "/reviews" | "/faq" | "/contact" | "/blog";
 
 type NavItem = {
 	href: NavHref;
