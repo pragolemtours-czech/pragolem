@@ -15,7 +15,7 @@ interface AboutGuidesSectionProps {
 export function AboutGuidesSection({ t, guides }: AboutGuidesSectionProps) {
 	return (
 		<section className="space-y-5">
-			<div className="w-full flex justify-center">
+			<div className="w-full flex justify-center bg-card rounded p-4">
 				<Image
 					src={"/images/guides/lucas_nathan.webp"}
 					alt={"Guides Pragolem Praga. Lucas and Nathan"}

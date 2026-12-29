@@ -54,7 +54,7 @@
 :root {
   --background: oklch(0.97 0.003 264.542); /* au lieu de oklch(1 0 0) */
   --foreground: oklch(0.13 0.028 261.692);
-  --card: oklch(92.27% 0.01274 255.643);
+  --card: oklch(83.433% 0.02784 255.17 / 0.424);
   --card-foreground: oklch(0.13 0.028 261.692);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.13 0.028 261.692);
@@ -62,7 +62,7 @@
   --primary-foreground: oklch(0.97 0.014 254.604);
   --secondary: oklch(0.967 0.001 286.375);
   --secondary-foreground: oklch(0.21 0.006 285.885);
-  --muted: oklch(92.408% 0.0076 260.882);
+  --muted: oklch(95.824% 0.00426 271.37 / 0.973);
   --muted-foreground: oklch(0.551 0.027 264.364);
   --accent: oklch(0.967 0.003 264.542);
   --accent-foreground: oklch(0.21 0.034 264.665);
