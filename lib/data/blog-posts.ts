@@ -402,4 +402,43 @@ Pour un séjour équilibré, l'idéal est souvent de commencer par un **free tou
       },
     },
   },
+    {
+    id: "blog-jan-hus-en",
+    slug: {
+      en: "jan-hus-czech-history",
+      fr: "jan-hus-czech-history",
+    },
+    locale: "en",
+    attributes: {
+      title: "Jan Hus: One of the most important figures of Czech history",
+      excerpt: "His statue dominates Old Town Square. Discover who Jan Hus was and why his legacy still matters in Prague.",
+      content: `# Jan Hus: One of the most important figures of Czech history
+One of the most important figures of Czech history is Jan Hus - you see his statue dominate the landscape on the Old Town Square. His reforms led to religious warfare in the 15th century, and again in the 17th century: the Thirty Years War. Today is the anniversary of the first anti-Hussite decree (1621) - part of the same war. This is the moment to book a private tour of Prague's Old Town specifically, to discover more about this captivating period of the history of the city. In between the Christmas markets and tourist hordes, there are numerous artefacts and reminders of the legacy of Jan Hus, that you would ordinarily simply walk past.
+Take the chance to learn something with us about Prague history, but also some of the more important events of European history. :)
+And if you want to read more about historical anniversaries in Czech history for December, we wrote an article for the local newspaper., featuredImage: { url: "/images/blog/jan-hus.webp", alt: "Statue of Jan Hus on Old Town Square in Prague", }, author: "Nathan", publishedAt: "2026-12-13", readingTimeMinutes: 1, seo: { metaTitle: "Jan Hus and Czech History | Pragolem", metaDescription: "Who was Jan Hus? Discover his legacy in Prague's Old Town with a private guided tour.", ogImage: "/images/blog/jan-hus.webp", }, }, relationships: { relatedTours: { data: [ { id: "tour-old-town-en", type: "tour", slug: "old-town-free-tour", locale: "en" }, { id: "tour-private-en", type: "tour", slug: "private-tours", locale: "en" }, ], }, }, },</code></pre><h2 style="caret-color: auto; color: inherit; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">Ejemplo: versión en francés</h2><pre spellcheck="false" autocorrect="off" autocapitalize="off" style="caret-color: auto; color: inherit; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><code class="language-js">  { id: "blog-jan-hus-fr", slug: { en: "jan-hus-czech-history", fr: "jan-hus-czech-history", }, locale: "fr", attributes: { title: "Jan Hus : l'une des plus grandes figures de l'histoire tchèque", excerpt: "Sa statue domine la place de la Vieille-Ville. Découvrez qui était Jan Hus et pourquoi son héritage compte encore à Prague.", content: # Jan Hus : l'une des plus grandes figures de l'histoire tchèque
+Jan Hus est l'une des figures les plus importantes de l'histoire tchèque : sa statue domine la place de la Vieille-Ville. Ses idées de réforme ont conduit à des guerres de religion au XVe siècle, puis de nouveau au XVIIe siècle avec la guerre de Trente Ans. Nous célébrons aujourd'hui l'anniversaire du premier décret anti-hussite (1621), un épisode de cette même guerre. C'est le moment idéal pour réserver une visite privée de la Vieille Ville de Prague et découvrir cette période passionnante de l'histoire de la ville. Entre les marchés de Noël et les foules de touristes, de nombreux vestiges et témoignages rappellent l'héritage de Jan Hus, devant lesquels on passerait normalement sans les remarquer.
+Profitez-en pour découvrir avec nous l'histoire de Prague, mais aussi certains grands événements de l'histoire européenne. :)
+Pour en savoir plus sur les anniversaires historiques tchèques de décembre, lisez l'article que nous avons écrit pour le journal local (en anglais).`,
+featuredImage: {
+url: "/images/blog/jan-hus.webp",
+alt: "Statue de Jan Hus sur la place de la Vieille-Ville à Prague",
+},
+author: "Nathan",
+publishedAt: "2026-12-13",
+readingTimeMinutes: 1,
+seo: {
+metaTitle: "Jan Hus et l'histoire tchèque | Pragolem",
+metaDescription: "Qui était Jan Hus ? Découvrez son héritage dans la Vieille Ville de Prague avec une visite privée.",
+ogImage: "/images/blog/jan-hus.webp",
+},
+},
+relationships: {
+relatedTours: {
+data: [
+{ id: "tour-old-town-fr", type: "tour", slug: "free-tour-vieille-ville", locale: "fr" },
+{ id: "tour-private-fr", type: "tour", slug: "visites-privees", locale: "fr" },
+],
+},
+},
+},
 ];
